@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+
+    /* Logo Image */
+    .container img {
+        width: 80px;
+        opacity: 1;   /* FIXED */
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+    }
+
+    /* Header Section */
+    header {
+        background: #090909;
+        color: #fff;
+        padding: 1rem 0;
+    }
+
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 20px;
+    }
+
+    header nav ul {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+    }
+
+    header nav ul li {
+        margin: 0 10px;
+    }
+
+    header nav ul li a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        text-align: center;
+        padding: 3rem 0;
+        background:
+            linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url("https://wallpapers.com/images/hd/chartered-accountant-audit-card-f6uh44v2f6on8zlr.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero h2 {
+        font-size: 2.5rem;
+        color: white;
+    }
+
+    /* WHY US SECTION */
+    .whyus-container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .feature-box {
+        background: #f8f8f8;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .feature-box img {
+        width: 100px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+    }
+
+    .feature-box h4 {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+    /* CSS for nav + dropdown */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 12px;
+  display: block;
+}
+
+.dropdown-menu {
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #111;
+  padding: 0;
+  margin: 0;
+  display: none;
+  min-width: 150px;
+}
+
+.dropdown-menu li a {
+  padding: 8px 12px;
+  color: #fff;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.nav-menu a:hover {
+  background: #222;
+}
+
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <img src="WhatsApp Image 2025-12-10 at 20.58.21_ea4a024d.jpg" alt="">
+        <h1>Sagar Gore & Associates</h1>
+       <!-- HTML -->
+<nav>
+  <ul class="nav-menu">
+    <li><a href="#home">Home</a></li>
+
+    <li class="dropdown">
+      <a href="#" class="dropdown-toggle">About ▼</a>
+      <ul class="dropdown-menu">
+        <li><a href="why-us.html">Why Us</a></li>
+        <li><a href="firm-profile.html">Firm Profile</a></li>
+        <li><a href="our-clientele.html">Clientele</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#services">Services</a></li>
+ 
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <h2>WHY US</h2>
+</section>
+
+<!-- WHY US FEATURES -->
+<div class="whyus-container">
+
+    <div class="feature-box">
+        <img src="WhatsApp Image 2025-12-03 at 15.12.05_f7a57ef0.jpg">
+        <h4>Experienced Staff</h4>
+        <p>By constantly learning, growing and keeping up with the latest developments in the field, our team is committed to providing our clients with services of the highest quality.</p>
+    </div>
+
+    <div class="feature-box">
+        <img src="WhatsApp Image 2025-12-11 at 12.52.44_41abee7e.jpg">
+        <h4>Modern Technology</h4>
+        <p>We invest in quality computer technology and personnel. We use accountancy software which are best in the industry.We use top-quality software and advanced accounting systems.</p>
+    </div>
+
+    <div class="feature-box">
+        <img src="WhatsApp Image 2025-12-11 at 12.52.44_139d238c.jpg">
+        <h4>Value to Clients</h4>
+        <p>We aim to add value <b>Sagar gore & Associates</b>, we truly believe in using every professional assignment to add value to our clients.ough every professional service we provide.</p>
+    </div>
+
+    <div class="feature-box">
+        <img src="WhatsApp Image 2025-12-11 at 12.52.45_8d599aa6.jpg">
+        <h4>Continuous Improvement</h4>
+        <p>In many cases, working with your financial records alerts us to improvements you could make in terms of accuracy, efficiency and we routinely pass on practical recommendations to our clients.</p>
+    </div>
+
+</div>
+
+
+</body>
+</html>

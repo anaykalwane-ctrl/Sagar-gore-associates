@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firm Profile</title>
+
+<style>
+
+/* --------------------- GLOBAL STYLES --------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Logo */
+.container img {
+    width: 80px;
+}
+
+/* Header */
+header {
+    background: #090909;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* NAVIGATION MENU */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    position: relative;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: block;
+}
+
+.nav-menu a:hover {
+    background: #222;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    list-style: none;
+    background: #111;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    padding: 0;
+    margin: 0;
+    display: none;
+}
+
+.dropdown-menu li a {
+    padding: 10px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://wallpapers.com/images/hd/chartered-accountant-audit-card-f6uh44v2f6on8zlr.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+}
+
+/* TABLE STYLES */
+#customers {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+}
+
+#customers th,
+#customers td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+#customers tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#customers th {
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <img src="WhatsApp Image 2025-12-10 at 20.58.21_ea4a024d.jpg" alt="Logo">
+
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="miniproject .html">Home</a></li>
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">About ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="why-us.html">Why Us</a></li>
+                        <li><a href="firm-profile.html">Firm Profile</a></li>
+                        <li><a href="our-clientele.html">Clientele</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#services">Services</a></li>
+              
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+    <h2>Firm Profile</h2>
+</section>
+
+<!-- TABLE SECTION -->
+
+<div class="container" style="max-width:1200px; margin:auto; padding:20px;">
+    <p style="text-align: center;">Sagar gore</p>
+
+<table id="customers">
+
+    <tr>
+        <th style="background:#ffffff; color:#000;">Name of the Firm and Constitution:</th>
+        <th style="background:#032448; color:#fff;">
+            ICAI Membership No:<br>
+            ICAI Firm Registration No:<br>
+            RBI Unique Code: <br>
+            PAN:<br>
+            Year of Certificate for Practice: <br>
+            Year of FCA:<br>
+            DISA:
+        </th>
+    </tr>
+
+    <tr>
+        <th style="background:#f3f6f9; color:#000;">Address</th>
+        <th style="background:#032448; color:#fff;">Type here</th>
+    </tr>
+
+    <tr>
+        <th style="background:#ffffff; color:#000;">Work Experience:</th>
+        <th style="background:#032448; color:#fff;"></th>
+    </tr>
+
+</table>
+
+</div>  
+
+</body>
+</html>
